@@ -14,6 +14,7 @@ I earned my bachelor's degree at Universidad Autonoma de Nuevo Leon, and wrote a
 
 
 ## Places we may have met
+- **January 12-15, 2027. Chicago (upcoming):** [Joint Mathematics Meetings](https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home)
 - **November 14, 2026. Yale, New Haven:** [GATSBY](https://sites.google.com/view/gatsby-fall-2026/home).
 - **June 8 - 12, 2026. Vanderbilt, Nashville:** [Topology Students Workshop](https://margalit.droppages.net/tsw26/index.html). I highly recommend attending this workshop!
 - **March 28 - 29, 2026. Boston College:** [AMS Spring sectional](https://www.ams.org/meetings/sectional/2331_special.html).
@@ -62,6 +63,6 @@ I am currently thinking about normal subgroups of mapping class groups and surfa
 ## Service
 - Graduate Student Association, Vicepresident.
 - I'm co-organizing HyperboliciTea this year with Katerina Stuopis.
-- I'm frequently a panelist for with the [Center for Teaching Excellence](https://www.bc.edu/bc-web/academics/sites/center-for-teaching-excellence.html) in events for international instructors.
+- I often serve as a panelist with the [Center for Teaching Excellence](https://www.bc.edu/bc-web/academics/sites/center-for-teaching-excellence.html) in events for international instructors.
 - Directed Reading Program (Spring 2026), Mentor. Projects: Introduction to mapping class groups, mentee Adam Wright. Surface braid groups, mentee Angie Wu.
   
